@@ -279,7 +279,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
                 ],
               ),
             ),
-          ] else if (dayOnly.isAfter(DateTime.now().add(const Duration(days: 6)))) ...[
+          ] else if (dayOnly.isAfter(DateTime.now().add(const Duration(days: 5)))) ...[
             const SizedBox(height: 12),
             const Text(
               'No hay datos de pronóstico para este día.\nEl pronóstico solo está disponible para los próximos 5 días.',
