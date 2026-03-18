@@ -36,12 +36,14 @@ class AppDateUtils {
   }
 
   static String relativeDate(DateTime date) {
+    const int daysInWeek = 7;
+    const int daysInMonth = 30;
     final now = DateTime.now();
     final diff = daysBetween(date, now);
     if (diff == 0) return 'Hoy';
     if (diff == 1) return 'Ayer';
-    if (diff < 7) return 'Hace $diff días';
-    if (diff < 30) return 'Hace ${(diff / 7).floor()} semana(s)';
+    if (diff < daysInWeek) return 'Hace $diff días';
+    if (diff < daysInMonth) return 'Hace ${(diff / daysInWeek).floor()} semana(s)';
     return formatDate(date);
   }
 }

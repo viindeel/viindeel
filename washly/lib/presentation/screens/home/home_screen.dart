@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../../../core/constants/api_constants.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/utils/date_utils.dart';
 import '../../providers/wash_history_provider.dart';
@@ -188,7 +189,7 @@ class HomeScreen extends StatelessWidget {
 
             const SizedBox(height: 16),
 
-            // Next 5 days quick overview
+            // Next days quick overview
             if (weatherProvider.recommendations.isNotEmpty) ...[
               Text(
                 'Próximos días',
@@ -221,7 +222,7 @@ class HomeScreen extends StatelessWidget {
       height: 100,
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
-        itemCount: nextDays.length.clamp(0, 5),
+        itemCount: nextDays.length.clamp(0, ApiConstants.forecastDays),
         itemBuilder: (context, index) {
           final entry = nextDays[index];
           final rec = entry.value;

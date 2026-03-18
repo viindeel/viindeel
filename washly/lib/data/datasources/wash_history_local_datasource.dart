@@ -64,6 +64,7 @@ class WashHistoryLocalDatasource {
   Future<List<WashRecordModel>> getRecordsByMonth(int year, int month) async {
     final db = await database;
     final startDate = DateTime(year, month, 1).toIso8601String();
+    // Day 0 of the next month equals the last day of the current month.
     final endDate = DateTime(year, month + 1, 0, 23, 59, 59).toIso8601String();
     final maps = await db.query(
       _tableName,

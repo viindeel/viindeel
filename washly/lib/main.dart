@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'app.dart';
+import 'core/services/notification_service.dart';
 import 'data/datasources/wash_history_local_datasource.dart';
 import 'data/datasources/weather_remote_datasource.dart';
 import 'data/repositories/wash_history_repository_impl.dart';
@@ -14,6 +15,9 @@ import 'presentation/providers/weather_provider.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
+  // Initialize notification service
+  await NotificationService().init();
 
   // Initialize datasources
   final weatherRemoteDatasource = WeatherRemoteDatasource();

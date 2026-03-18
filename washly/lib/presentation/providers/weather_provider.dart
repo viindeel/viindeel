@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:geolocator/geolocator.dart';
+import '../../core/services/notification_service.dart';
 import '../../domain/entities/wash_recommendation_entity.dart';
 import '../../domain/entities/weather_entity.dart';
 import '../../domain/usecases/get_wash_recommendation_usecase.dart';
@@ -151,7 +152,21 @@ class WeatherProvider extends ChangeNotifier {
       _recommendations[entry.key] = recommendation;
     }
 
+    // Trigger notifications based on today's recommendation
+    if (_settingsProvider.notificationsEnabled) {
+      _maybeNotify();
+    }
+
     _setState(WeatherLoadingState.loaded);
+  }
+
+  /// Sends a notification if today is a recommended day to wash the car.
+  void _maybeNotify() {
+    final recommendation = todayRecommendation;
+    if (recommendation == null) return;
+    if (recommendation.isRecommended) {
+      NotificationService().showGoodDayNotification();
+    }
   }
 
   void _setState(WeatherLoadingState state) {

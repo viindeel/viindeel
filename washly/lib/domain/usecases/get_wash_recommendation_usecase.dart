@@ -30,8 +30,13 @@ class GetWashRecommendationUsecase {
     final maxRainProb = weatherList.map((w) => w.rainProbability).reduce((a, b) => a > b ? a : b);
     final maxWindSpeed = weatherList.map((w) => w.windSpeed).reduce((a, b) => a > b ? a : b);
     final avgTemp = weatherList.map((w) => w.temperature).reduce((a, b) => a + b) / weatherList.length;
-    final hasRain = weatherList.any((w) => w.condition.toLowerCase() == 'rain' || w.condition.toLowerCase() == 'drizzle');
-    final hasThunderstorm = weatherList.any((w) => w.condition.toLowerCase() == 'thunderstorm');
+    final hasRain = weatherList.any((w) {
+      final c = w.condition.toLowerCase();
+      return c == 'rain' || c == 'drizzle';
+    });
+    final hasThunderstorm = weatherList.any(
+      (w) => w.condition.toLowerCase() == 'thunderstorm',
+    );
 
     // Rain probability penalty
     if (maxRainProb >= rainSensitivityThreshold) {
