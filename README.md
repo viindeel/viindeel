@@ -14,9 +14,10 @@
 ---
 <img src="https://github.com/viindeel/viindeel/blob/main/assets/divider.gif" width="100%"/>
 
-# ⚔️ Lore del Personaje (actualizado 2025)
+# ⚔️ Lore del Personaje (actualizado 2026)
 
-- 🎓 2º DAW — luchando contra el jefe final: **el TFM**  
+- 🎓 2º DAW — luchando contra el jefe final: **el TFG**  
+- 🧙 Misión actual: full-stack en **ProminenceAI** (seguimiento de marcas en las respuestas de ChatGPT, Claude, Gemini y compañía)  
 - 💾 Backend es amor, frontend es “acepto el sufrimiento por el equipo”  
 - 🔍 Si no entiendo el código fuente, no duermo. Punto.  
 - 🎶 Programo con rock 🤟
@@ -36,13 +37,25 @@
 ![Java](https://img.shields.io/badge/Java%2021-007396?style=for-the-badge&logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/Python%203.12-3776AB?style=for-the-badge&logo=python&logoColor=yellow)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart%20%2F%20Flutter-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+### Frameworks del Campamento
+![React](https://img.shields.io/badge/React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Angular](https://img.shields.io/badge/Angular%2018-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 
 ### Herramientas del Gremio
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ### IDEs del Olimpo
@@ -88,7 +101,7 @@
 ---
 <img src="https://github.com/viindeel/viindeel/blob/main/assets/divider2.gif" width="100%"/>
 
-# ⚡ Stats de Personaje (edición 2025 - totalmente canon)
+# ⚡ Stats de Personaje (edición 2026 - totalmente canon)
 
 <div align="center">
 
@@ -119,10 +132,19 @@
 ---
 <img src="https://github.com/viindeel/viindeel/blob/main/assets/divider2.gif" width="100%"/>
 
-# 🔥 Proyecto Épico en Curso
+# 🔥 Proyectos Épicos
 
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=viindeel&repo=claude-usage-tray-gnome&theme=dracula">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=viindeel&repo=angular-tienda-refactorizada&theme=dracula">
+</div>
+
+<div align="center">
+
+**🐧 claude-usage-tray-gnome** — indicador para la barra de GNOME que muestra el uso de Claude Code (ventanas de 5 horas y semanal). Versiones en Rust y Python.
+
+**🛒 Tienda online (Angular)** — refactorización de una tienda online con Angular.
+
 </div>
 
 ---
