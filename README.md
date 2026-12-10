@@ -7,8 +7,8 @@
   <sub>— Walter White si hubiera sido programador</sub>
 </p>
 
-### Full-Stack Padawan → Apuntando a Sith Lord del Backend
-**Clase actual:** Backend Sorcerer + Frontend Berserker  
+### AI Developer → Apuntando a Sith Lord de los Agentes
+**Clase actual:** AI Developer + Backend Sorcerer + Frontend Berserker  
 **Alineación:** Clean Code Lawful Good (con toques Chaotic Neutral cuando hay deadline)  
 **Arma principal:** Portátil y cascos negros como el alma de un StackOverFlow
 ---
@@ -16,8 +16,9 @@
 
 # ⚔️ Lore del Personaje (actualizado 2026)
 
-- 🎓 2º DAW — luchando contra el jefe final: **el TFG**  
-- 🧙 Misión actual: full-stack en **ProminenceAI** (seguimiento de marcas en las respuestas de ChatGPT, Claude, Gemini y compañía)  
+- 🎓 Ya no estudio: DAM en **EPSUM** (2025-2026), tras DAW y una formación en Prompt Engineering y LLMs por el MIT  
+- 🧙 Misión actual: **AI Developer en Miraiku** (agentes autónomos, integración de LLMs y desarrollo AI-Native)  
+- 🛠️ Antes: prácticas en **Docastix** y desarrollo en **mpforall** (Node.js y Flutter)  
 - 💾 Backend es amor, frontend es “acepto el sufrimiento por el equipo”  
 - 🔍 Si no entiendo el código fuente, no duermo. Punto.  
 - 🎶 Programo con rock 🤟
@@ -41,6 +42,13 @@
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart%20%2F%20Flutter-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+### Hechizos de IA
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
 ### Frameworks del Campamento
 ![React](https://img.shields.io/badge/React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -128,6 +136,17 @@
 - Arreglé un bug porque Mercurio estaba retrógrado (true story)  
 - Una vez deployé a producción… y funcionó a la primera (nadie me cree)  
 - Mi código favorito empieza con `// Dios mío, ¿quién escribió esto? Ah, yo...`
+
+---
+<img src="https://github.com/viindeel/viindeel/blob/main/assets/divider2.gif" width="100%"/>
+
+# 💼 Carrera
+
+- **AI Developer · Miraiku** (sept. 2026 - actualidad): agentes de IA, integración de LLMs y productos de principio a fin con flujos AI-Native.
+- **Estudiante en prácticas · Docastix** (mar. - jul. 2026)
+- **Desarrollador · mpforall** (mar. - jun. 2025): aplicaciones web con Node.js y móviles con Flutter.
+- **Formación:** DAM (EPSUM, 2025-2026) · DAW (EPSUM, 2024-2025) · DAM (IMF Business School, 2023-2024) · Prompt Engineering y LLMs (MIT).
+- **Certificaciones:** AI Fluency: Framework & Foundations · Introduction to Model Context Protocol · Extend Codex Workflows · Applied AI Foundations · Get Started with Codex.
 
 ---
 <img src="https://github.com/viindeel/viindeel/blob/main/assets/divider2.gif" width="100%"/>
