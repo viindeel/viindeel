@@ -107,19 +107,20 @@
 # 🏆 Trofeos del Salón de la Fama
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=viindeel&theme=dracula&no-frame=true&row=1&column=8&margin-w=15">
+
+![Repos públicos](https://img.shields.io/badge/Repos%20p%C3%BAblicos-11-6E40C9?style=for-the-badge&logo=github&logoColor=white)
+![Año de los GIFs](https://img.shields.io/badge/Compilando%20desde-2019-FF79C6?style=for-the-badge&logo=github&logoColor=white)
+![Café](https://img.shields.io/badge/Caf%C3%A9-%E2%88%9E-6F4E37?style=for-the-badge&logo=buymeacoffee&logoColor=white)
+
 </div>
 
 # 📊 Estadísticas de Leyenda (modo oscuro activado)
 
 <div align="center">
-  <img height="195px" src="https://github-readme-stats.vercel.app/api?username=viindeel&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&rank_icon=percentile">
   <img height="195px" src="https://github-readme-streak-stats.herokuapp.com/?user=viindeel&theme=dracula&hide_border=true">
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viindeel&layout=compact&theme=dracula&hide=html,jupyter%20notebook&size_weight=0.5&count_weight=0.5">
-</div>
+
 
 ---
 
@@ -165,8 +166,10 @@
 # 🔥 Proyectos Épicos
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=viindeel&repo=claude-usage-tray-gnome&theme=dracula">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=viindeel&repo=angular-tienda-refactorizada&theme=dracula">
+
+[![claude-usage-tray-gnome](https://img.shields.io/badge/claude--usage--tray--gnome-Rust%20%2F%20Python-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viindeel/claude-usage-tray-gnome)
+[![angular-tienda-refactorizada](https://img.shields.io/badge/angular--tienda--refactorizada-Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://github.com/viindeel/angular-tienda-refactorizada)
+
 </div>
 
 <div align="center">
